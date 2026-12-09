@@ -35,7 +35,7 @@ class NodesController < ApplicationController
     shared_conditions = [search_unconfirmed, search_expried_approved, search_expried_unapproved].map do |search|
       Ransack::Visitor.new.accept(search.base)
     end
-    nodes = q.result.where(shared_conditions.inject(:or))
+    nodes = q.result.joins(:confirmation).where(shared_conditions.inject(:or))
     @nodes = paginate(nodes).includes(:user, :place, :hardware, :operating_system, :confirmation, nics: :network)
   end
 
