@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    action_text-trix (2.1.20)
+    action_text-trix (2.1.21)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -85,7 +85,7 @@ GEM
     base64 (0.3.0)
     bcrypt (3.1.22)
     bcrypt_pbkdf (1.1.2)
-    bigdecimal (4.1.3)
+    bigdecimal (4.1.4)
     bindex (0.8.1)
     bootsnap (1.27.0)
       msgpack (~> 1.5)
@@ -114,7 +114,7 @@ GEM
       deep_merge (~> 1.2, >= 1.2.1)
       ostruct
     connection_pool (3.0.3)
-    crass (1.0.9)
+    crass (1.0.10)
     cssbundling-rails (1.4.3)
       railties (>= 6.0.0)
     csv (3.3.7)
@@ -136,7 +136,7 @@ GEM
       devise (>= 3.4.1)
       net-ldap (>= 0.16.0)
     dotenv (3.2.0)
-    drb (2.3.0)
+    drb (2.3.2)
     ed25519 (1.4.0)
     erb (6.1.0)
     erubi (1.13.1)
@@ -160,7 +160,7 @@ GEM
       activesupport (>= 7.0.0)
     jsbundling-rails (1.3.1)
       railties (>= 6.0.0)
-    json (3.2.0)
+    json (3.3.2)
     kamal (2.12.0)
       activesupport (>= 7.0)
       base64 (~> 0.2)
@@ -210,7 +210,7 @@ GEM
     mustermann (3.1.1)
     mysql2 (0.5.7)
       bigdecimal
-    net-imap (0.6.9)
+    net-imap (0.7.0)
       date
       net-protocol
     net-ldap (0.21.0)
@@ -229,7 +229,7 @@ GEM
     net-ssh (7.3.10)
       logger
     nio4r (2.7.5)
-    nokogiri (1.19.7-x86_64-linux-gnu)
+    nokogiri (1.19.8-x86_64-linux-gnu)
       racc (~> 1.4)
     orm_adapter (0.5.0)
     ostruct (0.6.3)
@@ -296,7 +296,7 @@ GEM
     rails-i18n (8.1.2)
       i18n (>= 0.7, < 2)
       railties (>= 8.0.0, < 9)
-    rails_admin (4.0.0.rc)
+    rails_admin (4.0.0.rc2)
       activemodel-serializers-xml (>= 1.0)
       csv
       kaminari (>= 0.14, < 2.0)
@@ -318,11 +318,11 @@ GEM
       activerecord (>= 8.1)
       activesupport (>= 8.1)
       i18n
-    rbs (4.3.0)
+    rbs (4.4.0)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
@@ -452,7 +452,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     warden (1.2.9)
       rack (>= 2.0.9)
@@ -502,7 +502,7 @@ DEPENDENCIES
   pundit
   rails (~> 8.1.4)
   rails-i18n (~> 8.1.0)
-  rails_admin (= 4.0.0.rc)
+  rails_admin (= 4.0.0.rc2)
   rails_admin-i18n
   ransack
   redis (>= 4.0.1)
