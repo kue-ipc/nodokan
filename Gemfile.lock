@@ -119,8 +119,8 @@ GEM
       railties (>= 6.0.0)
     csv (3.3.7)
     date (3.7.1)
-    debug (1.11.2)
-      irb (~> 1.10)
+    debug (1.13.2)
+      irb (~> 1.17)
       reline (>= 0.3.8)
     deep_merge (1.2.2)
     devise (5.0.4)
@@ -318,11 +318,11 @@ GEM
       activerecord (>= 8.1)
       activesupport (>= 8.1)
       i18n
-    rbs (4.3.0)
+    rbs (4.4.0)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
