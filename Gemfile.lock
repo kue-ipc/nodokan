@@ -250,7 +250,7 @@ GEM
       actionpack (>= 7.0.0)
       activesupport (>= 7.0.0)
       rack
-    psych (5.5.4)
+    psych (5.5.5)
       date
       stringio
     public_suffix (7.1.0)
